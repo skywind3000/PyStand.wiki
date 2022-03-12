@@ -1,1 +1,1 @@
-Welcome to the PyStand wiki!
+- [常见问题](Frequently-Asked-Questions)
