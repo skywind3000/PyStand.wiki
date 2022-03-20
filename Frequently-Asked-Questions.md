@@ -4,6 +4,8 @@
 
 - https://github.com/skywind3000/PyStand/issues/6
 
+按照里面的提示，手动设置下 qt plugin 目录的路径就可以用中文了。
+
 ## Win7 上面有没有办法用 Python 3.10 ？
 
 可以的：
