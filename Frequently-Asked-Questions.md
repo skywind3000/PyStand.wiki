@@ -4,7 +4,7 @@
 
 解决方案看这里：https://github.com/skywind3000/PyStand/issues/6
 
-## 想在 Win7 上面用 Python 3.10 有没有办法？
+## 想在 Win7 上面有没有办法用 Python 3.10 ？
 
 可以的：https://github.com/NulAsh/cpython
 
