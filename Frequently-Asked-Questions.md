@@ -28,9 +28,9 @@
 
 ```python
 python38.zip
+../site-packages
 .
 import site
-../site-packages
 ```
 
 那么直接启动 `runtime/python.exe` 就能默认 import 到 site-packages 下面的东西了。
