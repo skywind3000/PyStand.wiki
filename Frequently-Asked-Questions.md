@@ -14,7 +14,7 @@
 
 这个人把 python3.9, python3.10 移植回 win7 了。有 embeded 版本。
 
-## 如何使用 runtime 里的 python.exe 来调试？
+## 如何使用 runtime 里的 python.exe 来调试 ？
 
 有时候不确定是 PyStand 的问题还是嵌入式 Python 的问题，可以使用 runtime 里面的 python.exe 来进行调试，直接运行会找不到 site-packages 里的库，可以在你的程序里手工添加，还有一个方法是修改下 runtime 里的：
 
