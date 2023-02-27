@@ -14,9 +14,9 @@
 
 这个人把 python3.9, python3.10 移植回 win7 了。有 embeded 版本。
 
-## 使用 runtime 里面的 python.exe 找不到 site-packages 里的库？
+## 如何使用 runtime 里的 python.exe 来调试？
 
-完全可以用 runtime 里的 python.exe 来当作命令行版本的解释器来调试，需要修改下 runtime 里的：
+有时候不确定是 PyStand 的问题还是嵌入式 Python 的问题，可以使用 runtime 里面的 python.exe 来进行调试，直接运行会找不到 site-packages 里的库，可以在你的程序里手工添加，还有一个方法是修改下 runtime 里的：
 
     python38._pth
 
