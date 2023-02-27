@@ -24,12 +24,13 @@
 
     # import site
 
-再加上一行 `../site-packages` 变为：
+再加上两行 `..` 和 `../site-packages` 变为：
 
 ```python
 python38.zip
 ../site-packages
 .
+..
 import site
 ```
 
